@@ -1,0 +1,23 @@
+[package]
+name = "anulus-pq-registry-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "anulus-pq-registry"
+path = "src/main.rs"
+
+[dependencies]
+anulus-pq-registry-interface = { workspace = true }
+anulus-pq-registry-keygen = { workspace = true }
+anyhow = { workspace = true }
+base64 = { workspace = true }
+bs58 = { workspace = true }
+getrandom = { workspace = true }
+serde_json = { workspace = true }
+solana-keypair = "2.2"
+solana-pubkey = { version = "2.2", features = ["curve25519"] }
+solana-signer = "2.2"
+ureq = { version = "2", default-features = false, features = ["json", "tls"] }

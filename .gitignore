@@ -1,0 +1,6 @@
+/target
+**/target
+keys/
+*.keypair.json
+.env
+.DS_Store
